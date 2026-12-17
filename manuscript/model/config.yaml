@@ -1,0 +1,23 @@
+seed: 20261023
+canvas: [800.0, 500.0]
+grid: [24, 16]
+hidden: 128
+state_dim: 128
+epochs: 160
+batch_trials: 32
+learning_rate: 0.0006
+weight_decay: 0.0001
+grad_clip: 1.0
+patience: 20
+min_epochs: 35
+stop_loss_weight: 1.0
+action_loss_weight: 1.0
+trial_equal_sensitivity: false
+max_rollout_steps: 30
+stop_threshold: 0.5
+n_rollouts: 20
+n_interventions: 500
+folds: 5
+split_seed: 90421
+num_workers: 4
+amp: true

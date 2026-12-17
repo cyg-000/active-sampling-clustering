@@ -1,3 +1,13 @@
+# Quality-Sensitive Stopping in Perceptual Organization
+
+Updated 2026-12-17 · [Current manuscript figures and code](../manuscript/README.md)
+
+[Figures 1–5](../manuscript/figures/) · [Plotting scripts](../manuscript/scripts/) · [Input schema](../manuscript/INPUTS.md) · [Corrected Anchor-RNN](../manuscript/model/)
+
+For Figures 2–5, obtain the plotting inputs separately as documented in the input schema. Run `python manuscript/build.py` from the repository root after installing `manuscript/requirements.txt`. The material below documents the earlier release.
+
+---
+
 # Figure source
 
 This directory preserves the final plotting scripts and source artwork for the
